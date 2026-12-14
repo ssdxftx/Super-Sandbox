@@ -8,7 +8,7 @@
         "requiredResource": "Admission",
         "uniques": [
             "Never appears as a Barbarian unit",
-            "Only Available <in cities with a [Sandbox Entity Admission]> <in cities without a [Sandbox Mode Key]>",
+            "Only available <in cities with a [Sandbox Entity Admission]> <in cities without a [Sandbox Mode Key]>",
             "Cannot attack",
             "Founds a new city"
         ]
@@ -23,20 +23,20 @@
         "requiredResource": "Admission",
         "uniques": [
             "Never appears as a Barbarian unit",
-            "<in cities with a [Sandbox Entity Admission]> <in cities without a [Sandbox Mode Key]> Only Available",
+            "Only available <in cities with a [Sandbox Entity Admission]> <in cities without a [Sandbox Mode Key]>",
             "Can move after attacking",
-            "May Paradrop up to [16] tiles from inside friendly territory",
+            "May Paradrop to [Land] tiles up to [16] tiles away <in [{Friendly} {Land}] tiles>",
             "Unit will heal every turn, even if it performs an action",
             "Can see over obstacles",
             "Can see invisible [All] units",
             "May capture killed [All] units",
             "[2] Sight <for [Embarked] units>",
             "May attack when embarked",
-            "Defense bonus when embarked",
+            "[+100]% Strength <when defending> <when [Embarked]>",
             "Eliminates combat penalty for attacking across a coast",
             "Eliminates combat penalty for attacking over a river",
-            "[1] Movement point cost to disembark",
-            "[1] Movement point cost to embark",
+            "[1] Movement point cost to disembark",
+            "[1] Movement point cost to embark",
             "[256] additional attacks per turn"
         ]
     },
@@ -51,23 +51,22 @@
         "requiredResource": "Admission",
         "uniques": [
             "Never appears as a Barbarian unit",
-            "<in cities with a [Sandbox Entity Admission]> <in cities without a [Sandbox Mode Key]> Only Available",
+            "Only available <in cities with a [Sandbox Entity Admission]> <in cities without a [Sandbox Mode Key]>",
             "Can move after attacking",
             "[4] Range",
             "Ranged attacks may be performed over obstacles",
-            "Blast radius [2]",
-            "May Paradrop up to [16] tiles from inside friendly territory",
+            "May Paradrop to [Land] tiles up to [16] tiles away <in [{Friendly} {Land}] tiles>",
             "Unit will heal every turn, even if it performs an action",
             "Can see over obstacles",
             "Can see invisible [All] units",
             "May capture killed [All] units",
             "[2] Sight <for [Embarked] units>",
             "May attack when embarked",
-            "Defense bonus when embarked",
+            "[+100]% Strength <when defending> <when [Embarked]>",
             "Eliminates combat penalty for attacking across a coast",
             "Eliminates combat penalty for attacking over a river",
-            "[1] Movement point cost to disembark",
-            "[1] Movement point cost to embark",
+            "[1] Movement point cost to disembark",
+            "[1] Movement point cost to embark",
             "[256] additional attacks per turn"
         ]
     },
@@ -80,9 +79,9 @@
         "requiredResource": "Admission",
         "uniques": [
             "Never appears as a Barbarian unit",
-            "<in cities with a [Sandbox Entity Admission]><in cities without a [Sandbox Mode Key]> Only Available",
+            "Only available <in cities with a [Sandbox Entity Admission]> <in cities without a [Sandbox Mode Key]>",
             "Cannot attack",
-            "[-99]% tile improvement construction time",
+            "[-99]% construction time for [All] improvements",
             "Can build [All Road] improvements on tiles"
         ]
     }

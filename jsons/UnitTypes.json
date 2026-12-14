@@ -44,7 +44,7 @@
 
             "[1] Movement point cost to embark",
 
-            "Defense bonus when embarked",
+            "[+100]% Strength <when defending> <when [Embarked]>",
 
             "May attack when embarked",
 
